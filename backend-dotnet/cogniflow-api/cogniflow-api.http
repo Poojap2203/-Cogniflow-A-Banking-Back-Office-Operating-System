@@ -1,0 +1,6 @@
+@cogniflow_api_HostAddress = http://localhost:5127
+
+GET {{cogniflow_api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
